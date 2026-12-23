@@ -13,7 +13,7 @@ Servat solves all four with a **split fixed-frame architecture**:
 ```
    ┌────────────────────────────────────────────────────────────┐
    │  OUTSIDE (Top of Fridge) — Servat External Hub             │
-   │  • Mini-Linux SBC (Pi Zero 2 W / Radxa Zero 3W)            │
+   │  • Mini-Linux SBC (Orange Pi Zero 2W / Luckfox Pico Ultra W)│
    │  • USB-C 5V wall power (no batteries)                      │
    │  • Wi-Fi only (unobstructed RF, BLE disabled)              │
    │  • Local HTTP API + Web UI + mDNS (_servat._tcp.local.)    │

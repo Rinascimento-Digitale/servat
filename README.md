@@ -5,7 +5,7 @@
 Servat brings internal vision and entry/exit inventory tracking to existing refrigerators without drilling, batteries inside the cold compartment, or proprietary cloud lock-in.
 
 Inspired by modern flagship refrigerators, Servat uses a **split architecture**:
-- **External Hub (outside, on top of the fridge):** mini-Linux board (e.g. Raspberry Pi Zero 2 W / Radxa Zero 3W) powered via USB-C from the existing wall outlet, with unobstructed Wi-Fi and zero heat inside the fridge.
+- **External Hub (outside, on top of the fridge):** low-cost mini-Linux board (e.g. Orange Pi Zero 2W or Luckfox Pico Ultra W; V2 roadmap: ESP32-S3 USB-UVC Host) powered via USB-C from the existing wall outlet, with unobstructed Wi-Fi and zero heat inside the fridge.
 - **Ultra-thin Flat USB Ribbon (< 0.5 mm):** routes cleanly under the top magnetic door seal without breaking the thermal seal or flexing on the moving door.
 - **Internal Camera Pod (mounted on the fixed upper frame):** wide-angle (140°–160°) USB UVC camera tilted downward across the shelves, with optional second side-shelf camera over the same USB bus, ambient light door detection, and anti-fog enclosure.
 
