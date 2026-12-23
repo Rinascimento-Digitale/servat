@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "servat-device"
+version = "0.1.0"
+description = "Local-first smart fridge camera hub daemon for Servat"
+readme = "../README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mdns = ["zeroconf>=0.132.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+servat-device = "servat_device.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["servat_device*"]

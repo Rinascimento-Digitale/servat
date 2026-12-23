@@ -1,0 +1,14 @@
+{
+  "domain": "servat",
+  "name": "Servat Fridge",
+  "version": "0.1.0",
+  "config_flow": true,
+  "documentation": "https://github.com/Rinascimento-Digitale/servat",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "zeroconf": [
+    {
+      "type": "_servat._tcp.local."
+    }
+  ]
+}

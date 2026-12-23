@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Servat Fridge Hub",
+        "data": {
+          "host": "Host or IP address",
+          "port": "Port",
+          "api_token": "API Token (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the Servat hub on the local network."
+    },
+    "abort": {
+      "already_configured": "This Servat hub is already configured."
+    }
+  }
+}
