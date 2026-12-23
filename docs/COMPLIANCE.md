@@ -4,11 +4,11 @@ This document tracks the regulatory, safety, and privacy requirements for turnin
 
 ## 1. Radio Equipment Directive (RED 2014/53/EU & EN 18031-1)
 
-- **Wi-Fi Only (Zero Bluetooth/BLE):** Bluetooth/BLE is disabled in software (`dtoverlay=disable-bt` on Raspberry Pi / equivalent on target SBC) and omitted from product claims. This avoids the Bluetooth SIG qualification fee and narrows RF testing scope to 2.4 GHz Wi-Fi only.
-- **Pre-certified Radio Module:** Using a CE-certified SBC/module (e.g. Raspberry Pi Zero 2 W or certified Wi-Fi SoM) simplifies RED RF testing (EN 300 328), while EMC (EN 55032 / EN 55035) must still be verified on the assembled kit including the flat USB ribbon cable.
+- **Wi-Fi Only (Zero Bluetooth/BLE):** Bluetooth/BLE is disabled in firmware (`btStop()` on ESP32-S3) and omitted from product claims. This avoids the Bluetooth SIG qualification fee and narrows RF testing scope to 2.4 GHz Wi-Fi only.
+- **Pre-certified Radio Module:** Using an Espressif pre-certified `ESP32-S3-WROOM-1-N16R8` module simplifies RED RF testing (EN 300 328), while EMC (EN 55032 / EN 55035) must still be verified on the assembled kit including the flat USB ribbon cable.
 - **EN 18031-1 Cybersecurity:**
-  - Unique per-device provisioning secret / API token (no default shared passwords).
-  - Signed OTA updates or verified package updates for consumer units.
+  - Unique per-device provisioning WPA2 key (QR label) and optional API token (no default shared passwords).
+  - ESP32-S3 Secure Boot v2 + Flash Encryption + signed OTA updates on consumer CE units, with an unlocked Maker / Dev Kit edition for self-builders.
   - Local-only operation by default; no mandatory outbound telemetry.
 
 ## 2. Cyber Resilience Act (CRA — Regulation (EU) 2024/2847)

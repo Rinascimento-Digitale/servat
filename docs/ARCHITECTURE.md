@@ -13,20 +13,20 @@ Servat solves all four with a **split fixed-frame architecture**:
 ```
    ┌────────────────────────────────────────────────────────────┐
    │  OUTSIDE (Top of Fridge) — Servat External Hub             │
-   │  • Mini-Linux SBC (Orange Pi Zero 2W / Luckfox Pico Ultra W)│
-   │  • USB-C 5V wall power (no batteries)                      │
-   │  • Wi-Fi only (unobstructed RF, BLE disabled)              │
-   │  • Local HTTP API + Web UI + mDNS (_servat._tcp.local.)    │
+   │  • ESP32-S3-N16R8 (16 MB Flash + 8 MB Octal PSRAM)         │
+   │  • USB-C 5V wall power (no batteries, no microSD)          │
+   │  • Wi-Fi only (unobstructed RF, BLE disabled via btStop()) │
+   │  • Local HTTP API + mDNS (_servat._tcp.local.)             │
    └─────────────────────────────┬──────────────────────────────┘
                                  │
-          Ultra-thin Flat USB 2.0 FPC Ribbon (< 0.5 mm)
+          Ultra-thin Flat USB Ribbon (<= 0.5 mm)
           routed once under the upper magnetic door seal
                                  │
    ┌─────────────────────────────▼──────────────────────────────┐
    │  INSIDE (Fixed Upper Frame) — Servat Camera Pod            │
-   │  • Wide-angle 150°–160° USB UVC camera tilted ~35° down    │
-   │  • Ambient light door trigger (or optional Hall/reed)      │
-   │  • Optional 2nd USB UVC camera on mid-side wall via hub    │
+   │  • Wide-angle 150°–160° Full-Speed MJPEG UVC camera (35°)  │
+   │  • Hardware LDR / Hall door trigger                        │
+   │  • Optional 2nd mid-shelf camera via FSUSB30 USB mux       │
    │  • Sealed anti-fog housing, mounted with cold-rated VHB    │
    └────────────────────────────────────────────────────────────┘
                                  │
